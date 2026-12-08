@@ -1,0 +1,29 @@
+
+package com.api.automation.models.response;
+
+public class AuthResponse {
+
+    private String token;
+    private String reason;
+
+    // Default Constructor
+    public AuthResponse() {
+    }
+
+    // Getter and Setter
+    public String getToken() {
+        return token;
+    }
+
+    public void setToken(String token) {
+        this.token = token;
+    }
+
+    public String getReason() {
+        return reason;
+    }
+
+    public void setReason(String reason) {
+        this.reason = reason;
+    }
+}

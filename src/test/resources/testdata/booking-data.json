@@ -1,0 +1,25 @@
+
+[
+  {
+    "firstname": "Shantanu",
+    "lastname": "Mhala",
+    "totalprice": 1500,
+    "depositpaid": true,
+    "additionalneeds": "Breakfast",
+    "bookingdates": {
+      "checkin": "2026-12-10",
+      "checkout": "2026-12-15"
+    }
+  },
+  {
+    "firstname": "Rahul",
+    "lastname": "Patil",
+    "totalprice": 2000,
+    "depositpaid": false,
+    "additionalneeds": "Dinner",
+    "bookingdates": {
+      "checkin": "2026-12-20",
+      "checkout": "2026-12-25"
+    }
+  }
+]
